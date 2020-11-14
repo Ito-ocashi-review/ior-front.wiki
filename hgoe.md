@@ -1,1 +1,0 @@
-[sample2](Users/sy/itoocashireview.gif)
